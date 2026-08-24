@@ -43,8 +43,6 @@ coverage.html
 *.pprof
 
 # ---- Secrets / local env ----
-.env
-.env.*
 *.pem
 *.key
 
@@ -65,3 +63,5 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 .gitignore
+config.bat
+node_modules
